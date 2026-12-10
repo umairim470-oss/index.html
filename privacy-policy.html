@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08173d" />
+  <title>Privacy Policy — Pasa Darbar</title>
+  <meta name="description" content="Official Privacy Policy for Pasa Darbar Online & Offline Board Game." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 50% 18%, #1d4bb0 0%, #0d2359 55%, #050d24 100%);
+      color: #f8fafc;
+      font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 22px 14px 40px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: linear-gradient(180deg, rgba(22, 54, 130, 0.94) 0%, rgba(7, 19, 51, 0.97) 100%);
+      border: 2px solid #ffe787;
+      border-radius: 22px;
+      padding: 26px 22px;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
+    }
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(255, 231, 135, 0.3);
+      margin-bottom: 18px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .crown {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #ffe98a, #a86a00);
+      border: 2px solid #fff4bf;
+      display: grid;
+      place-items: center;
+      font-size: 20px;
+    }
+    h1 {
+      font-size: 1.45rem;
+      font-weight: 900;
+      background: linear-gradient(180deg, #fffbe0, #ffd24d 60%, #d48200);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .back-btn {
+      padding: 9px 14px;
+      border-radius: 11px;
+      border: 1.5px solid #fff3b8;
+      background: linear-gradient(180deg, #ffe26a, #e69d00);
+      color: #361e00;
+      font-size: 0.84rem;
+      font-weight: 900;
+      text-decoration: none;
+    }
+    .meta-pill {
+      display: inline-block;
+      margin-bottom: 16px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.2);
+      border: 1px solid #34d399;
+      color: #a7f3d0;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+    h2 {
+      font-size: 1.05rem;
+      color: #ffe98a;
+      margin-top: 20px;
+      margin-bottom: 7px;
+    }
+    p, li {
+      font-size: 0.92rem;
+      color: #e2e8f0;
+    }
+    ul {
+      padding-left: 20px;
+      margin-top: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    code {
+      background: rgba(4, 12, 34, 0.7);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #fde68a;
+      font-size: 0.84rem;
+    }
+    .contact-box {
+      margin-top: 18px;
+      padding: 14px;
+      border-radius: 14px;
+      background: rgba(4, 12, 34, 0.75);
+      border: 1px solid rgba(255, 226, 133, 0.35);
+    }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="top-bar">
+      <div class="brand">
+        <div class="crown">👑</div>
+        <div>
+          <h1>PASA DARBAR — Privacy Policy</h1>
+        </div>
+      </div>
+      <a class="back-btn" href="index.html">← Play Game</a>
+    </div>
+
+    <div class="meta-pill">Effective Date: December 10, 2026 • Online &amp; Offline Board Game</div>
+
+    <p>This Privacy Policy describes how <strong>Pasa Darbar</strong> handles information when you use our web or mobile board game. We designed Pasa Darbar with a privacy-first approach so you can enjoy playing online and offline without handing over personal information to central tracking servers.</p>
+
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>Pasa Darbar does <strong>not</strong> operate a central user database and does not collect, rent, or sell your personal data. All profile and game preferences are stored strictly on your own device using browser storage (<code>localStorage</code> and <code>sessionStorage</code>):</p>
+    <ul>
+      <li><strong>Account &amp; Profile Details:</strong> Your chosen username, display name, gender preference, selected avatar or optional profile photo, and a locally hashed login password.</li>
+      <li><strong>Friends &amp; Preferences:</strong> Usernames added to your local Friends list and settings such as language, sound effects, vibration, token speed, and board theme.</li>
+    </ul>
+
+    <h2>2. Online Multiplayer &amp; Peer-to-Peer Connections</h2>
+    <p>When you create or join a 6-digit Online Room, Pasa Darbar uses WebRTC peer-to-peer networking powered by PeerJS signaling and standard STUN servers (Google STUN and Twilio STUN) to connect devices directly.</p>
+    <ul>
+      <li>Only gameplay actions (dice rolls, token moves), live room chat/emojis, your display profile (name, avatar/photo), and DJ music sync controls are shared directly with other participants in your active room.</li>
+      <li>Room chat and match state are ephemeral and are automatically cleared when you leave or close the room.</li>
+      <li>Standard network metadata (such as your IP address) is temporarily used by WebRTC / signaling servers strictly to establish the peer-to-peer connection.</li>
+    </ul>
+
+    <h2>3. Optional Photos &amp; Local Audio Files</h2>
+    <p>If you voluntarily upload a profile picture or select local audio (MP3) files from your device, Pasa Darbar accesses only the exact files you pick. Uploaded photos are resized locally on your device, and local audio files are never stored on any external server. Users are responsible for using only audio files they own or are licensed to play.</p>
+
+    <h2>4. Advertising &amp; Analytics</h2>
+    <p>This edition of Pasa Darbar does not include third-party advertising SDKs or behavioral tracking analytics.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Pasa Darbar is designed as a general-audience board game. Because no account information is transmitted to or stored on a developer server, we do not knowingly collect personal information from children under 13 years of age.</p>
+
+    <h2>6. Data Deletion &amp; Your Choices</h2>
+    <p>You can delete all your locally saved Pasa Darbar data at any time by opening <strong>Settings → Privacy Policy → Delete Local Data</strong> inside the game, or by clearing your browser/app site data.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time if new features are added. Any updates will be reflected on this page with an updated effective date.</p>
+
+    <div class="contact-box">
+      <h2 style="margin-top:0;">8. Contact Us</h2>
+      <p>If you have any questions or requests regarding this Privacy Policy, please contact the Pasa Darbar developer at: <strong>support@pasadarbar.app</strong></p>
+    </div>
+
+    <footer>© 2026 Pasa Darbar • All Rights Reserved</footer>
+  </main>
+</body>
+</html>
